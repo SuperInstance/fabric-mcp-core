@@ -1,0 +1,21 @@
+[package]
+name = "fabric-mcp-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Temporal event-driven core for fabric-mcp: FabricClock, ring-buffer EventBus with EventFilter queries, CommitmentEngine promise state machine, AgentRegistry heartbeats - std-only, zero deps."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/fabric-mcp-core"
+homepage = "https://github.com/SuperInstance/fabric-mcp-core"
+readme = "README.md"
+keywords = ["event-bus", "temporal", "commitments", "mcp", "determinism"]
+categories = ["concurrency", "data-structures"]
+
+[dependencies]
+
+[lib]
+name = "fabric_mcp_core"
+path = "src/lib.rs"
+
+[workspace]
