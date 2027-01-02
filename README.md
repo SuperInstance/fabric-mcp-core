@@ -89,7 +89,7 @@ assert_eq!(done.status, CommitmentStatus::Completed);
 | `AgentRegistry` | Heartbeats; online iff last heartbeat is within 120_000 ms |
 
 Zero third-party dependencies. `#![forbid(unsafe_code)]`. MSRV 1.70.
-`publish = false`. Dual license MIT OR Apache-2.0.
+`publish = false` at the 0.1.0 session. Dual license MIT OR Apache-2.0. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 ## Spec versus this core
 
@@ -119,3 +119,7 @@ Open choices the spec leaves free are listed as `[design]` in
 - WorkspaceWatcher 500 ms debounce
 - Channel registry
 - crates.io publish
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
